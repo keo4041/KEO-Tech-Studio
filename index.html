@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KEO Marketing | Solutions Digitales au Togo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        .gradient-text {
+            background: linear-gradient(to right, #2563eb, #9333ea);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #f3f4f6 0%, #e0e7ff 100%);
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-blue-800">KEO<span class="text-blue-500">.</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#business" class="text-gray-600 hover:text-blue-600 font-medium">Solutions Business</a>
+                    <a href="#perso" class="text-gray-600 hover:text-blue-600 font-medium">Carrière & Étudiants</a>
+                    <a href="#contact" class="bg-blue-600 text-white px-4 py-2 rounded-full font-medium hover:bg-blue-700 transition">Contactez-nous</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <a href="https://wa.me/22893504509" class="text-blue-600 text-2xl"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-bg pt-28 pb-20 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                Boostez votre présence <br>
+                <span class="gradient-text">Digitale au Togo</span>
+            </h1>
+            <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
+                De la gestion de réseaux sociaux pour votre entreprise à la création de votre CV professionnel. KEO Marketing est votre partenaire de croissance.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#business" class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold shadow-lg hover:bg-blue-700 transition">Je suis une Entreprise</a>
+                <a href="#perso" class="bg-white text-blue-600 border border-blue-200 px-8 py-3 rounded-lg font-semibold shadow-sm hover:bg-gray-50 transition">Je suis un Particulier</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="business" class="py-20 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wide">B2B Solutions</span>
+                <h2 class="text-3xl font-bold mt-2">Packs Marketing Mensuels</h2>
+                <p class="text-gray-500">Abonnement sans engagement. Arrêtez quand vous voulez.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <div class="border rounded-2xl p-8 card-hover bg-gray-50">
+                    <h3 class="text-xl font-bold text-gray-800">STARTER</h3>
+                    <p class="text-sm text-gray-500 mb-4">Pour les petits commerces</p>
+                    <div class="text-3xl font-bold text-blue-900 mb-6">35 000 F<span class="text-sm font-normal text-gray-500">/mois</span></div>
+                    <ul class="space-y-3 mb-8 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 2 Visuels Pro / semaine</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Publication Facebook</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Réponse aux commentaires</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Support WhatsApp</li>
+                    </ul>
+                    <a href="https://wa.me/22893504509?text=Bonjour,%20je%20suis%20intéressé%20par%20le%20Pack%20STARTER" class="block w-full text-center py-2 border border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 font-semibold transition">Choisir Starter</a>
+                </div>
+
+                <div class="border-2 border-blue-600 rounded-2xl p-8 card-hover relative bg-white shadow-xl transform md:-translate-y-4">
+                    <div class="absolute top-0 right-0 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg">POPULAIRE</div>
+                    <h3 class="text-xl font-bold text-blue-600">GROWTH</h3>
+                    <p class="text-sm text-gray-500 mb-4">Pour boutiques & restaurants</p>
+                    <div class="text-3xl font-bold text-blue-900 mb-6">70 000 F<span class="text-sm font-normal text-gray-500">/mois</span></div>
+                    <ul class="space-y-3 mb-8 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i> <strong>3 Posts</strong> par semaine</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i> Visuels + Reels inclus</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i> Gestion Facebook & TikTok</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i> <strong>1 Visite</strong> / mois (Shooting)</li>
+                        <li class="flex items-center"><i class="fas fa-check text-blue-600 mr-2"></i> Rapport de performance</li>
+                    </ul>
+                    <a href="https://wa.me/22893504509?text=Bonjour,%20je%20suis%20intéressé%20par%20le%20Pack%20GROWTH" class="block w-full text-center py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 font-bold shadow-md transition">Choisir Growth</a>
+                </div>
+
+                <div class="border rounded-2xl p-8 card-hover bg-gray-50">
+                    <h3 class="text-xl font-bold text-gray-800">PRO</h3>
+                    <p class="text-sm text-gray-500 mb-4">Pour entreprises établies</p>
+                    <div class="text-3xl font-bold text-blue-900 mb-6">120 000 F<span class="text-sm font-normal text-gray-500">/mois</span></div>
+                    <ul class="space-y-3 mb-8 text-sm">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Publication Quotidienne (L-V)</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Stratégie de Contenu</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Gestion LinkedIn (B2B)</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> 2 Visites / mois</li>
+                    </ul>
+                    <a href="https://wa.me/22893504509?text=Bonjour,%20je%20suis%20intéressé%20par%20le%20Pack%20PRO" class="block w-full text-center py-2 border border-blue-600 text-blue-600 rounded-lg hover:bg-blue-50 font-semibold transition">Choisir Pro</a>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-purple-900 to-indigo-800 rounded-2xl p-8 text-white mb-16 shadow-2xl relative overflow-hidden">
+                <div class="absolute -right-10 -top-10 bg-yellow-400 w-32 h-32 rounded-full opacity-20"></div>
+                <div class="flex flex-col md:flex-row items-center justify-between z-10 relative">
+                    <div class="mb-6 md:mb-0">
+                        <h3 class="text-2xl font-bold text-yellow-400 mb-2">🎉 Pack "CÉLÉBRATION"</h3>
+                        <p class="text-indigo-200 mb-4">Idéal pour promos de fin d'année, soirées ou lancements.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                            <div class="bg-white/10 p-3 rounded"><strong>Avant:</strong> 3 Visuels + Compte à rebours</div>
+                            <div class="bg-white/10 p-3 rounded"><strong>Pendant:</strong> 2h Live (Photos + Stories)</div>
+                            <div class="bg-white/10 p-3 rounded"><strong>Après:</strong> Vidéo Souvenir + Album</div>
+                        </div>
+                    </div>
+                    <div class="text-center md:text-right min-w-[200px]">
+                        <div class="text-3xl font-bold mb-3">75 000 FCFA</div>
+                        <a href="https://wa.me/22893504509?text=Info%20Pack%20Celebration" class="inline-block bg-yellow-400 text-purple-900 px-6 py-2 rounded-full font-bold hover:bg-yellow-300 transition">Réserver Maintenant</a>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="text-xl font-bold mb-6 border-l-4 border-blue-600 pl-3">Les "Add-ons" à la carte</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-white border p-4 rounded-lg shadow-sm text-center">
+                    <i class="fas fa-pen-nib text-2xl text-blue-500 mb-2"></i>
+                    <h4 class="font-bold text-sm">Logo Pro</h4>
+                    <p class="text-xs text-gray-500">25 000 F</p>
+                </div>
+                <div class="bg-white border p-4 rounded-lg shadow-sm text-center">
+                    <i class="fas fa-video text-2xl text-blue-500 mb-2"></i>
+                    <h4 class="font-bold text-sm">Montage Reel</h4>
+                    <p class="text-xs text-gray-500">10 000 F</p>
+                </div>
+                <div class="bg-white border p-4 rounded-lg shadow-sm text-center">
+                    <i class="fas fa-ad text-2xl text-blue-500 mb-2"></i>
+                    <h4 class="font-bold text-sm">Ads Setup</h4>
+                    <p class="text-xs text-gray-500">5 000 F</p>
+                </div>
+                <div class="bg-white border p-4 rounded-lg shadow-sm text-center">
+                    <i class="fas fa-map-marker-alt text-2xl text-blue-500 mb-2"></i>
+                    <h4 class="font-bold text-sm">Google Maps</h4>
+                    <p class="text-xs text-gray-500">15 000 F</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="perso" class="py-20 px-4 bg-gray-100">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wide">B2C Services</span>
+                <h2 class="text-3xl font-bold mt-2">KEO Tech Studio</h2>
+                <p class="text-gray-500">Votre carrière, notre priorité.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-purple-600">
+                    <div class="flex items-center justify-between mb-6">
+                        <h3 class="text-2xl font-bold text-purple-800">🤖 Le Coach Togo (IA)</h3>
+                        <i class="fas fa-qrcode text-4xl text-gray-300"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6">Service automatisé par intelligence artificielle. Rapide et efficace.</p>
+                    
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm">
+                            <thead>
+                                <tr class="border-b">
+                                    <th class="py-2 font-semibold">Service</th>
+                                    <th class="py-2 font-semibold text-right">Prix</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y">
+                                <tr>
+                                    <td class="py-3">CV Flash (Mise en page auto)</td>
+                                    <td class="py-3 text-right font-bold text-purple-600">500 F</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3">CV Pro IA (Réécriture + Mots-clés)</td>
+                                    <td class="py-3 text-right font-bold text-purple-600">2 000 F</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3">Pack Complet (CV + Audio 15min)</td>
+                                    <td class="py-3 text-right font-bold text-purple-600">3 500 F</td>
+                                </tr>
+                                <tr>
+                                    <td class="py-3">Simul. Entretien (Audio)</td>
+                                    <td class="py-3 text-right font-bold text-purple-600">1 000 F</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <button class="w-full mt-6 bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition">Scanner le QR Code</button>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h4 class="font-bold text-lg mb-4 text-gray-800"><i class="fas fa-user-tie text-blue-500 mr-2"></i> Services en Agence</h4>
+                        <ul class="space-y-3 text-sm text-gray-600">
+                            <li class="flex justify-between">
+                                <span>Consultation CV Expert (Bernice)</span>
+                                <span class="font-bold text-black">5 000 F</span>
+                            </li>
+                            <li class="flex justify-between border-t pt-2">
+                                <span>Location Box "Entretien" <br><span class="text-xs text-gray-400">Bureau, Fibre, Ring Light</span></span>
+                                <span class="font-bold text-black">1 500 F/h</span>
+                            </li>
+                            <li class="flex justify-between border-t pt-2">
+                                <span>Photos Passeport (4)</span>
+                                <span class="font-bold text-black">1 000 F</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-sm">
+                        <h4 class="font-bold text-lg mb-4 text-gray-800"><i class="fas fa-print text-orange-500 mr-2"></i> Branding & Goodies</h4>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="text-center p-2 bg-orange-50 rounded">
+                                <div class="text-xs text-gray-500">Mug Custom</div>
+                                <div class="font-bold">3 500 F</div>
+                            </div>
+                            <div class="text-center p-2 bg-orange-50 rounded">
+                                <div class="text-xs text-gray-500">T-Shirt</div>
+                                <div class="font-bold">dès 4 500 F</div>
+                            </div>
+                            <div class="text-center p-2 bg-orange-50 rounded">
+                                <div class="text-xs text-gray-500">Stickers A4</div>
+                                <div class="font-bold">1 000 F</div>
+                            </div>
+                            <div class="text-center p-2 bg-orange-50 rounded">
+                                <div class="text-xs text-gray-500">Reliure</div>
+                                <div class="font-bold">500 F</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-gray-900 text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h2 class="text-2xl font-bold mb-4">KEO Tech Studio</h2>
+                <p class="text-gray-400 mb-4">Votre partenaire digital au cœur de Lomé. Nous transformons vos idées en succès.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook fa-lg"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram fa-lg"></i></a>
+                    <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin fa-lg"></i></a>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="text-lg font-bold mb-4 text-blue-400">Nous Trouver</h3>
+                <ul class="space-y-2 text-gray-300">
+                    <li><i class="fas fa-map-marker-alt w-6"></i> Quartier Totsi, Lomé (Près de...)</li>
+                    <li><i class="fas fa-phone w-6"></i> +228 93 50 45 09</li>
+                    <li><i class="fas fa-envelope w-6"></i> contact@keomarketing.tg</li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold mb-4 text-blue-400">Paiement & Support</h3>
+                <p class="text-gray-400 text-sm mb-4">Paiements mobiles sécurisés acceptés.</p>
+                <div class="flex space-x-3 mb-6">
+                    <span class="bg-yellow-400 text-black px-3 py-1 rounded text-xs font-bold">TMoney</span>
+                    <span class="bg-blue-600 text-white px-3 py-1 rounded text-xs font-bold">Flooz</span>
+                </div>
+                <a href="https://wa.me/22893504509" class="flex items-center justify-center bg-green-600 text-white py-2 px-4 rounded hover:bg-green-700 transition w-full">
+                    <i class="fab fa-whatsapp text-xl mr-2"></i> Discuter sur WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-500 text-sm">
+            &copy; 2025 KEO Marketing. Tous droits réservés.
+        </div>
+    </footer>
+
+</body>
+</html>
